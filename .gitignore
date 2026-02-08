@@ -15,7 +15,6 @@ __pycache__/
 # ===============================
 # Virtual Environments
 # ===============================
-.env
 .venv
 venv/
 env/
@@ -43,7 +42,6 @@ htmlcov/
 # ===============================
 # VS Code & IDEs
 # ===============================
-.vscode/
 .idea/
 
 # ===============================
@@ -66,7 +64,6 @@ yarn-error.log*
 # Environment / secrets
 # ===============================
 *.env
-.env.local
 
 # ===============================
 # Git safety
@@ -79,3 +76,4 @@ yarn-error.log*
 # ===============================
 !README.md
 !requirements.txt
+config.bat
